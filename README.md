@@ -77,4 +77,4 @@ npx convex run seed:seedCelebs
 ---
 
 **Soul Sync - Kết nối Tâm hồn bằng Công nghệ và Tinh tú.**
-Built with ❤️ by RenE2703 & Team.
+Built with ❤️ by My Team.
